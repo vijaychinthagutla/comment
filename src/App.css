@@ -1,0 +1,20 @@
+.app-container{
+  height: 100vh;
+  width: 100vw;
+}
+.card{
+  width: 500px;
+  margin-left: auto;
+  margin-right: auto;
+}
+h1{
+  text-align: center;
+
+}
+p{
+  text-align: center;
+}
+.content-items{
+  display: flex;
+  flex-direction: column;
+}

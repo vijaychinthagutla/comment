@@ -1,0 +1,36 @@
+.comment-item{
+    display: flex;
+    margin: 20px 0;
+}
+.profile{
+    background-color: #0284c7;
+    color: white;
+    height: 40px;
+    width:40px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+}
+.content{
+    margin-left: 15px;
+    width: 100%;
+}
+.name-item{
+    display: flex;
+    gap: 10px;
+}
+.comment-text{
+    margin: 5px 0;
+}
+.action button{
+    margin-right: 10px;
+    border: none;
+    background: none;
+    cursor: pointer;
+}
+.liked{
+    color:#0284c7;
+    font-weight: bold;
+}
